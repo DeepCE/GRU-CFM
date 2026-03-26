@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+torch
+minio
+ray[default]
